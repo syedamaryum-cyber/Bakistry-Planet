@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pick your mood and find a sweet treat suggestion from Bakistry Planet.">
+    <title>Food to Your Mood | Bakistry Planet</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="../index.html"><span class="brand-title"><img class="brand-mark" src="../images/bakistry-planet-mark.svg" alt=""> Bakistry <span>Planet</span></span><span class="brand-tagline">Made with love</span></a>
+        <nav aria-label="Main navigation"><ul>
+            <li><a href="../index.html">Home</a></li><li><a href="about.html">About</a></li>
+            <li><a href="vision.html">Services</a></li><li><a href="food-to-your-mood.html" aria-current="page">Food to your mood</a></li>
+            <li><a href="gallery.html">Gallery</a></li><li><a href="feedback.html">Contact</a></li>
+            <li><a class="nav-cta" href="registration.html">Join us</a></li>
+        </ul></nav>
+    </header>
+    <main class="page-shell">
+        <div class="page-heading">
+            <p class="eyebrow">Your mood, your munchies</p>
+            <h1>What are you craving today?</h1>
+            <p>Choose how you’re feeling and we’ll find a little bakery magic to match.</p>
+        </div>
+        <section class="content-panel registration-wrap">
+            <form class="mood-form" id="mood-form">
+                <label for="mood">Pick your mood
+                    <select id="mood" name="mood" required>
+                        <option value="" selected disabled>Choose your mood</option>
+                        <option value="celebration">I'm celebrating</option>
+                        <option value="cozy">I want something cozy</option>
+                        <option value="dreamy">I'm feeling dreamy</option>
+                        <option value="bright">I need a little sunshine</option>
+                    </select>
+                </label>
+                <button class="button form-submit" type="submit">Find my treat <span aria-hidden="true">✦</span></button>
+            </form>
+            <p class="mood-result" id="mood-result" aria-live="polite" hidden></p>
+            <p class="form-note">Just for fun—choose what sounds good to you!</p>
+        </section>
+        <section class="content-panel section-gap text-center">
+            <p class="eyebrow">Need more inspiration?</p>
+            <h2>Explore all our cosmic treats</h2>
+            <a class="button" href="vision.html">Browse the menu <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="../index.html"><img class="brand-mark" src="../images/bakistry-planet-mark.svg" alt=""> Bakistry Planet</a>
+        <p>Little moments, freshly baked. © 2026 Bakistry Planet.</p>
+        <a href="feedback.html">Say hello <span aria-hidden="true">→</span></a>
+    </footer>
+    <script>
+        const moodSuggestions = {
+            celebration: "A celebration calls for The Andromeda Vortex—made to order and decorated with cosmic love.",
+            cozy: "For a cozy moment, try our Nightfall Boule: slow-made artisan bread with a moonlit blue crust and starry details.",
+            dreamy: "Feeling dreamy? Supernova Swirls bring midnight-blue frosting and a little sparkle to your day.",
+            bright: "Add a little moonlight with our Tarte Clair de Lune, a berry-filled bake decorated with a crescent and stars."
+        };
+
+        document.getElementById("mood-form").addEventListener("submit", (event) => {
+            event.preventDefault();
+            const mood = document.getElementById("mood").value;
+            const result = document.getElementById("mood-result");
+            result.textContent = moodSuggestions[mood];
+            result.hidden = false;
+        });
+    </script>
+</body>
+</html>

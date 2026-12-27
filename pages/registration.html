@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join the Bakistry Planet bakery community with our simple registration form.">
+    <title>Join Bakistry Planet | Registration</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="../index.html"><span class="brand-title"><img class="brand-mark" src="../images/bakistry-planet-mark.svg" alt=""> Bakistry <span>Planet</span></span><span class="brand-tagline">Made with love</span></a>
+        <nav aria-label="Main navigation"><ul>
+            <li><a href="../index.html">Home</a></li><li><a href="about.html">About</a></li>
+            <li><a href="vision.html">Services</a></li><li><a href="food-to-your-mood.html">Food to your mood</a></li>
+            <li><a href="gallery.html">Gallery</a></li><li><a href="feedback.html">Contact</a></li>
+            <li><a class="nav-cta" href="registration.html" aria-current="page">Join us</a></li>
+        </ul></nav>
+    </header>
+    <main class="page-shell">
+        <div class="page-heading">
+            <p class="eyebrow">A sweeter inbox</p>
+            <h1>Join the Bakistry community.</h1>
+            <p>Sign up for bakery news, seasonal treats and a little inspiration from our kitchen.</p>
+        </div>
+        <section class="content-panel registration-wrap">
+            <form class="registration-form" action="#" method="get">
+                <div class="form-row">
+                    <label for="register-name">Full name
+                        <input id="register-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+                    </label>
+                    <label for="register-email">Email address
+                        <input id="register-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                    </label>
+                </div>
+                <label for="register-password">Create a password
+                    <input id="register-password" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required>
+                </label>
+                <label for="register-interest">What are you most interested in?
+                    <select id="register-interest" name="interest" required>
+                        <option value="" selected disabled>Choose one</option>
+                        <option>Cakes and celebrations</option>
+                        <option>Pastries and desserts</option>
+                        <option>Breads and savoury bakes</option>
+                        <option>All things baking</option>
+                    </select>
+                </label>
+                <label class="terms-label" for="register-updates">
+                    <input id="register-updates" name="updates" type="checkbox" required>
+                    <span>I agree to receive Bakistry Planet updates and understand I can unsubscribe at any time.</span>
+                </label>
+                <p class="form-note">This is a front-end demonstration. Do not enter a real password; the form does not create an account or store information.</p>
+                <button class="button form-submit" type="submit">Create my account <span aria-hidden="true">→</span></button>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="../index.html"><img class="brand-mark" src="../images/bakistry-planet-mark.svg" alt=""> Bakistry Planet</a>
+        <p>Little moments, freshly baked. © 2026 Bakistry Planet.</p>
+        <a href="feedback.html">Need help? <span aria-hidden="true">→</span></a>
+    </footer>
+</body>
+</html>
