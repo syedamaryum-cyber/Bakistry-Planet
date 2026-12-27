@@ -38,7 +38,7 @@ Open <http://localhost:8000> in a browser. Press `Ctrl+C` in the terminal to sto
 
 ## Deploy with GitHub Pages
 
-The Pages workflow publishes the repository root, including `index.html`, on pushes to `main` or the hosting branch. To deploy another branch manually, run **Deploy to GitHub Pages** from the Actions tab. In **Settings → Pages → Build and deployment**, set the source to **GitHub Actions** if it is not already selected. After a successful deployment, GitHub shows the site URL in the workflow run and Pages settings.
+The Pages workflow publishes the repository root, including `index.html`, on pushes to `main`. It can also be run manually from `main` in the Actions tab. The `github-pages` environment currently allows deployments only from `main`, so changes on another branch cannot deploy until they are on `main`. In **Settings → Pages → Build and deployment**, set the source to **GitHub Actions** if it is not already selected. After a successful deployment, GitHub shows the site URL in the workflow run and Pages settings.
 
 All page, stylesheet and local image links are relative, so they also work when the site is served from the repository's GitHub Pages subpath.
 
